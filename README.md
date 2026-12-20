@@ -1,12 +1,19 @@
 # Finite Self-Power Sums
 
-Two English-language mathematical preprints by **ZL**. Version 1, December 20, 2026. These are preprints, not peer-reviewed publications.
+**Current preprint (v2, December 20, 2026)**  
+**Elementary Interpolation and Nonexistence Theorems for Finite Self-Power Sums**  
+**Author:** ZL · English · 7 pages
 
-| Preprint | PDF |
-|---|---|
-| **A Real-Analytic Elementary Interpolant for Finite Self-Power Sums** | [Read](preprints/Elementary_Interpolation_of_Self-Power_Sums_ZL.pdf) · [Download](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Elementary_Interpolation_of_Self-Power_Sums_ZL.pdf) |
-| **Two Nonexistence Results for Elementary Expressions for Self-Power Sums** | [Read](preprints/Nonexistence_Results_for_Self-Power_Sums_ZL.pdf) · [Download](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Nonexistence_Results_for_Self-Power_Sums_ZL.pdf) |
+[Read the PDF](preprints/Self_Power_Sums_Elementary_Interpolation_and_Nonexistence_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Self_Power_Sums_Elementary_Interpolation_and_Nonexistence_ZL.pdf)
 
-The first paper gives a fixed elementary expression that is real analytic on the positive real axis and agrees with $S_n=\sum_{k=1}^n k^k$ at positive integers. It uses unrestricted trigonometric arguments. The second paper proves that no real-analytic elementary function is an antidifference of $(x+1)^{x+1}$ on an entire real tail; it also rules out integer interpolation for the narrower function class specified there. These conclusions concern different requirements and are compatible.
+This manuscript consolidates and supersedes the two separate v1 preprints. It is a preprint and has not been peer reviewed.
 
-The sequence is recorded in [OEIS A001923](https://oeis.org/A001923). An [earlier discussion](https://math.stackexchange.com/questions/4186651/closed-form-of-sum-of-nn-series) asks about the same sum; it does not give a fixed-length elementary formula. No priority claim is made.
+## Main results
+
+- A fixed elementary expression, real analytic on the positive real axis, that agrees with $S_n=\sum_{k=1}^n k^k$ at every positive integer.
+- Nonexistence of an elementary solution, analytic on a real tail, to $F(x+1)-F(x)=(x+1)^{x+1}$ on that tail.
+- Nonexistence of a fixed elementary interpolant for the narrower function class specified in the paper, which allows trigonometric functions with eventually bounded arguments.
+
+The revision proves the global real-analytic domain of the auxiliary digit-sum interpolant, expands the base and modular arguments, and includes a reproducible exact-integer verification for $n=1,\ldots,5$ without materializing the packed integers. It also explains why unrestricted trigonometric arguments affect the integer-interpolation restriction but do not give a real-variable antidifference. The paper acknowledges assistance from OpenAI's GPT.
+
+The sequence is [OEIS A001923](https://oeis.org/A001923). No priority claim is made.
