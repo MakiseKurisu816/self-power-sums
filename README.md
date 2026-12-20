@@ -35,3 +35,7 @@ This companion constructs a fixed elementary interpolant for $\sum_{k=1}^n k^{k^
 [Read the PDF](preprints/Variable_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Variable_Exponent_Self_Power_Sums_ZL.pdf)
 
 This companion gives a single elementary interpolation construction for finite self-power sums with positive integer-valued polynomial exponents and with exponent $2^k$. It also rules out real-analytic, differentially algebraic antidifferences on a real tail for every nonconstant entire exponent that is real on the real axis. It acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
+
+## Supplementary note: the Abel–Plana integral
+
+[An Abel–Plana Integral for Finite Self-Power Sums](notes/abel-plana-self-power-sums.md) gives a contour proof of the integral representation and its real-variable difference identity.
