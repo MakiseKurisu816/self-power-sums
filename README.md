@@ -26,3 +26,12 @@ The sequence is [OEIS A001923](https://oeis.org/A001923). No priority claim is m
 [Read the PDF](preprints/Quadratic_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Quadratic_Exponent_Self_Power_Sums_ZL.pdf)
 
 This companion constructs a fixed elementary interpolant for $\sum_{k=1}^n k^{k^2}$ using a baseline subtraction that isolates the square-index slice of a packed array. It also proves that the corresponding real-tail difference equation has no analytic differentially algebraic solution and rules out integer interpolation for the restricted trigonometric class specified in the paper. The paper includes Python code for exact integer verification and acknowledges assistance from OpenAI's GPT. It has not been peer reviewed.
+
+## Companion preprint: variable exponents (v1, December 20, 2026)
+
+**A Uniform Elementary Interpolant for Variable-Exponent Self-Power Sums**  
+**Author:** ZL · English · 3 pages
+
+[Read the PDF](preprints/Variable_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Variable_Exponent_Self_Power_Sums_ZL.pdf)
+
+This companion gives a single elementary interpolation construction for finite self-power sums with positive integer-valued polynomial exponents and with exponent $2^k$. It also rules out real-analytic, differentially algebraic antidifferences on a real tail for every nonconstant entire exponent that is real on the real axis. It acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
