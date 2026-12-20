@@ -66,3 +66,7 @@ For positive integer exponent sequences given by a fixed expression using ration
 [Read the PDF](preprints/Nondefinability_of_Finite_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Nondefinability_of_Finite_Self_Power_Sums_ZL.pdf)
 
 This short paper rules out every interpolant definable in the real field with restricted analytic functions and exponentiation, not just restricted elementary expressions. The normalized partial sums force a divergent ordinary asymptotic expansion. The result also rules out a definable real-tail antidifference. The preprint acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
+
+## Research note: sharp growth of the asymptotic coefficients
+
+[Sharp Growth of the Asymptotic Coefficients of Finite Self-Power Sums](notes/sharp-asymptotics-of-self-power-coefficients.md) gives a full asymptotic equivalent with its constant and proves Gaussian localization of the contributing shifts around $N/\log N$.
