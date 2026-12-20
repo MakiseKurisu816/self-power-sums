@@ -57,3 +57,12 @@ This companion gives a single elementary interpolation construction for finite s
 [Read the PDF](preprints/Nested_Factorial_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Nested_Factorial_Exponent_Self_Power_Sums_ZL.pdf)
 
 For positive integer exponent sequences given by a fixed expression using rational operations and factorials, including finitely nested factorials, the paper constructs an unrestricted elementary interpolant and gives the exact eventual-constancy criterion in the restricted class. The construction uses a weighted integer-constraint count; the obstruction uses Gamma definability and independent logarithmic monodromies. The preprint acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
+
+## Preprint: nondefinability of finite self-power sums (v1, December 20, 2026)
+
+**Finite Self-Power Sums Have No Definable Interpolant in the Real Analytic-Exponential Field**  
+**Author:** ZL · English · 2 pages
+
+[Read the PDF](preprints/Nondefinability_of_Finite_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Nondefinability_of_Finite_Self_Power_Sums_ZL.pdf)
+
+This short paper rules out every interpolant definable in the real field with restricted analytic functions and exponentiation, not just restricted elementary expressions. The normalized partial sums force a divergent ordinary asymptotic expansion. The result also rules out a definable real-tail antidifference. The preprint acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
