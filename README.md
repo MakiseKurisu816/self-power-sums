@@ -39,3 +39,7 @@ This companion gives a single elementary interpolation construction for finite s
 ## Supplementary note: the Abel–Plana integral
 
 [An Abel–Plana Integral for Finite Self-Power Sums](notes/abel-plana-self-power-sums.md) gives a contour proof of the integral representation and its real-variable difference identity.
+
+## Research note: rational-diagonal exponents
+
+[Elementary Interpolation for Self-Power Sums with Rational-Diagonal Exponents](notes/rational-diagonal-exponent-self-power-sums.md) gives unrestricted interpolation for every positive-integer rational-diagonal exponent sequence, an exact restricted classification for rational generating functions, and a restricted obstruction for all fixed-order Fuss–Catalan exponents.
