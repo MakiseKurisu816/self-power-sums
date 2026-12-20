@@ -48,3 +48,12 @@ This companion gives a single elementary interpolation construction for finite s
 
 - [Elementary interpolation for factorial exponents](notes/factorial-exponent-self-power-sums.md) treats integer-valued factorial combinations and proves a restricted obstruction for a single polynomial factorial argument.
 - [Sparse exponents and two restricted interpolation obstructions](notes/sparse-exponent-self-power-sums.md) gives fixed and variable sparse-exponent constructions and proves the bounded-growth and recurring-value obstructions.
+
+## Preprint: nested factorial exponents (v1, December 20, 2026)
+
+**A Two-Sided Interpolation Theorem for Self-Power Sums with Nested Factorial Exponents**  
+**Author:** ZL · English · 5 pages
+
+[Read the PDF](preprints/Nested_Factorial_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Nested_Factorial_Exponent_Self_Power_Sums_ZL.pdf)
+
+For positive integer exponent sequences given by a fixed expression using rational operations and factorials, including finitely nested factorials, the paper constructs an unrestricted elementary interpolant and gives the exact eventual-constancy criterion in the restricted class. The construction uses a weighted integer-constraint count; the obstruction uses Gamma definability and independent logarithmic monodromies. The preprint acknowledges assistance from OpenAI's GPT and has not been peer reviewed.
