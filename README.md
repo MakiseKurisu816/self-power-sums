@@ -42,4 +42,4 @@ This companion gives a single elementary interpolation construction for finite s
 
 ## Research note: rational-diagonal exponents
 
-[Elementary Interpolation for Self-Power Sums with Rational-Diagonal Exponents](notes/rational-diagonal-exponent-self-power-sums.md) gives unrestricted interpolation for every positive-integer rational-diagonal exponent sequence, an exact restricted classification for rational generating functions, and a restricted obstruction for all fixed-order Fuss–Catalan exponents.
+[Elementary Interpolation for Self-Power Sums with Rational-Diagonal Exponents](notes/rational-diagonal-exponent-self-power-sums.md) gives unrestricted interpolation for every positive-integer rational-diagonal exponent sequence, and an exact restricted classification for every exponent sequence satisfying a polynomial-coefficient linear recurrence, including all rational diagonals and algebraic generating functions.

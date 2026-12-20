@@ -43,20 +43,43 @@ All its moduli are positive. At integers $n,T$ it gives exactly $H_n(T)$. The co
 
 Integer extraction was checked in 26 cases, including the Catalan diagonal, signed coefficients, rational coefficients requiring denominator clearing, and the four-variable product of two central-binomial diagonals.
 
-## 2. Exact restricted classification for rational generating functions
+## 2. Exact restricted classification for polynomial recurrences
 
-If $\sum_{k\ge1}a_kt^k$ is rational, a restricted elementary interpolant on sufficiently large integers exists **if and only if** $a_k$ is eventually constant. If analyticity on all of $(0,\infty)$ and interpolation at every positive integer are both required, the condition is $a_2=a_3=\cdots$; $a_1$ is immaterial.
+**Theorem.** Suppose the positive integers $a_n$ satisfy an eventual nontrivial linear recurrence with polynomial coefficients. A restricted elementary interpolant for $S_n$ at every sufficiently large integer exists **if and only if** $a_n$ is eventually constant. If analyticity on all of $(0,\infty)$ and interpolation at every positive integer are both required, the condition is $a_2=a_3=\cdots$.
 
-Indeed, for a candidate interpolant $F$, its consecutive differences are positive eventually by definability and positivity at large integers. The eventual analytic germ
-$A(x)=\log(F(x)-F(x-1))/\log x$ is definable and satisfies $A(n)=a_n$. A rational generating function makes the eventual sequence a finite sum of terms $p(n)\lambda^n$, with distinct nonzero characteristic roots and polynomial multipliers. Any active negative root or nonreal conjugate pair can be isolated by a real polynomial in the forward shift, annihilating all other active roots and reducing the selected multiplicity to one. Its filtered sequence takes both signs infinitely often. For a nonreal root the phase orbit is either dense on the circle or a finite cycle whose cosine has zero mean and is not identically zero. For a negative root the signs alternate. In either case this contradicts the eventual fixed sign (or vanishing) of the corresponding definable germ obtained by filtering $A$.
+Consequently the positive theorem in Section 1 and this obstruction give a two-sided classification for the whole rational-diagonal class. Such diagonals are D-finite by Lipshitz, and a univariate D-finite series has polynomially recursive coefficients by Stanley.
 
-The remaining positive real roots give an entire exponential polynomial $P_*(x)$, real on the real axis and definable on the real axis, with $P_*(n)=a_n$ eventually. By o-minimality $A-P_*$ vanishes on a tail. The [variable-exponent antidifference obstruction](../preprints/Variable_Exponent_Self_Power_Sums_ZL.pdf) now implies $P_*$ is constant: otherwise the candidate would give a differentially algebraic analytic real-tail antidifference. Conversely, if the exponent is eventually constant, polynomial summation plus a constant gives eventual interpolation. Under the additional global analyticity requirement this polynomial must equal $F$ everywhere on the positive axis by the identity theorem. For $n\ge2$, consecutive differences then force $a_n$ to be the same constant. That condition is also sufficient.
+### Extending the recovered exponent toward the left
 
-## 3. A restricted obstruction beyond rational generating functions
+Let $F$ be a candidate, and put $A(x)=\log(F(x)-F(x-1))/\log x$ on a real tail. The consecutive difference is positive there, because it is definable and is positive at all sufficiently large integers. The analytic germ $A$ is definable and $A(n)=a_n$. Remove any leading zero coefficients and translate the recurrence to write it as $\sum_{i=0}^r p_i(n)a_{n+i}=0$ with $p_0\not\equiv0$. The same identity holds with $n$ replaced by $x$ and $a_{n+i}$ by $A(x+i)$ on a real tail: the definable discrepancy has arbitrarily large zeros, so its zero set contains a tail.
+
+The recurrence defines the exponent successively to the left by
+$$
+ A(z)=-\frac{\sum_{i=1}^r p_i(z)A(z+i)}{p_0(z)}.
+$$
+More precisely, if $A$ has a meromorphic germ at each real point in $(b,\infty)$, define those at points in $(b-1,\infty)$ by this expression. All shifts on the right are already defined; division by the nonzero polynomial creates at most a pole. On the overlap the new germs equal the old ones, by the recurrence. Beginning with the holomorphic germs of the original real-analytic tail and iterating gives a compatible meromorphic germ at every real point. These germs patch on small complex disks centered on the real axis: intersecting disks meet the real axis and agree there as meromorphic germs. Thus $A$ is single valued and meromorphic on a connected complex neighborhood of $\mathbb R$, not necessarily on all of $\mathbb C$.
+
+### The obstruction on a neighborhood of the real axis
+
+The monodromy proof from the variable-exponent preprint works on this neighborhood. For clarity, suppose $A$ is nonconstant. For fixed $m$, use the component containing the real axis of the common domains of $A(z+j)$, $1\le j\le m$. Let $K$ be its field of single-valued meromorphic functions and put $\ell_j=\log(z+j)$, $g_j=\exp(A(z+j)\ell_j)$ as germs at a positive real ordinary point. Choose a nearby generic complex base point $u$ at which every $\Im A(u+j)\ne0$, avoiding the poles of the finitely many coefficients of any proposed polynomial relation. This is possible by the open mapping theorem. A loop enclosing just $-j$ among the $m$ logarithmic branch points fixes the other pairs and the meromorphic coefficients, while
+$$
+(\ell_j(u),g_j(u))\longmapsto
+(\ell_j(u)\pm2\pi i,\ q_jg_j(u)),\qquad
+q_j=\exp(\pm2\pi i A(u+j)).
+$$
+The loop and its access path avoid all poles, including any poles at the branch points themselves. Choose the orientation giving $0<|q_j|<1$. Each discrete orbit is Zariski dense in its two coordinates: in a polynomial vanishing on the orbit, divide by the least power of $q_j^k$ occurring; its coefficient polynomial at $\ell_j(u)\pm2\pi i k$ cannot tend to zero unless it vanishes identically. Independent repetitions of the loops give density in all $2m$ coordinates, and variation of $u$ proves algebraic independence over $K$.
+
+The coefficient $g_j^{(r)}/g_j$ is a polynomial in $\ell_j$ of degree $r$ with leading coefficient $A'(z+j)^r$. This follows by differentiating and using $g_j'/g_j=A'(z+j)\ell_j+A(z+j)/(z+j)$. For $0\le r<m$, the leading total-degree part of the determinant of this coefficient matrix is the Vandermonde in $A'(z+j)\ell_j$, and is nonzero. Thus the first $m$ derivatives, counting order zero, of $\sum_{j=1}^m g_j$ are algebraically independent over $\mathbb C(z)$.
+
+On the real tail the definition of $A$ gives $F(x+1)-F(x)=\exp(A(x+1)\log(x+1))$. Telescoping gives $F(x+m)-F(x)=\sum_{j=1}^m g_j(x)$. The derivatives of a differentially algebraic germ generate a field of finite ordinary transcendence degree, say $D_0$: beyond the first algebraically dependent derivative, implicit differentiation of its separable minimal polynomial generates further derivatives without increasing transcendence degree. Translation preserves this bound. The compositum for $F(x+m)$ and $F(x)$ has transcendence degree at most $2D_0$, contradicting the preceding independence for $m>2D_0$. Hence $A$ is constant and $a_n$ eventually constant.
+
+Conversely, eventual constancy gives polynomial summation plus a constant on the integer tail. If $F$ is analytic on all of $(0,\infty)$, o-minimality forces equality with that polynomial on a tail, and the analytic identity theorem forces equality on the whole positive axis. Consecutive differences for integers $n\ge2$ then require $a_n$ to equal the eventual constant; $1^{a_1}=1$ imposes no condition on $a_1$. That condition is also sufficient.
+
+## 3. Example: Fuss–Catalan exponents
 
 For every fixed integer $r\ge2$, take $a_n=\binom{rn}{n}/((r-1)n+1)$, the Fuss–Catalan sequence. Its generating function, including the constant term 1, satisfies $C=1+t C^r$, so Section 1 applies. There is no restricted elementary interpolant even on sufficiently large integers.
 
-To prove this, form $A(x)$ from a candidate interpolant as in Section 2. Let
+For an independent first-order proof of the obstruction, form $A(x)$ from a candidate interpolant as in Section 2. Let
 $$
 U_r(x)=\frac{\Gamma(rx+1)}{\Gamma(x+1)\Gamma((r-1)x+2)},\qquad b_r(x)=U_r(x+1)/U_r(x).
 $$
@@ -64,11 +87,11 @@ The multiplier $b_r$ is rational, and $A(x+1)=b_r(x)A(x)$ on a real tail by o-mi
 
 The rational multiplier has a zero at $-1/r$. Its denominator roots are $-1$ and $-j/(r-1)$ for $2\le j\le r$; none lies in $-1/r+\mathbb Z$. A constant times $f(x+1)/f(x)$ with rational $f$ has total divisor zero on each orbit modulo $\mathbb Z$, so $b_r$ cannot have this form. By Hardouin–Singer, Corollary 3.4, $U_r$ is differentially transcendental over $\mathbb C(x)$. This contradicts the differential algebraicity of the elementary germ $A$, since such a relation on a tail would give the same meromorphic identity for $U_r$.
 
-The restricted classification for all algebraic generating functions is not established here.
-
 ## References and acknowledgment
 
 - A. Bostan, L. Dumont, and B. Salvy, [*Algebraic Diagonals and Walks: Algorithms, Bounds, Complexity*](https://arxiv.org/abs/1510.04526), J. Symbolic Comput. 83 (2017), 68–92.
+- L. Lipshitz, [*The diagonal of a D-finite power series is D-finite*](https://doi.org/10.1016/0021-8693(88)90166-4), J. Algebra 113 (1988), 373–378.
+- R. P. Stanley, [*Differentiably finite power series*](https://math.mit.edu/~rstan/pubs/pubfiles/45.pdf), European J. Combin. 1 (1980), 175–188.
 - C. Hardouin and M. F. Singer, [*Differential Galois Theory of Linear Difference Equations*](https://arxiv.org/pdf/0801.1493#page=11), Math. Ann. 342 (2008), 333–377.
 - L. van den Dries, A. Macintyre, and D. Marker, [*The Elementary Theory of Restricted Analytic Fields with Exponentiation*](https://www.math.ens.psl.eu/~zchatzid/papiers/o-min-21/DMM.pdf), Ann. of Math. 140 (1994), 183–205.
 
