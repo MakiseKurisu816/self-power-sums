@@ -70,3 +70,7 @@ This short paper rules out every interpolant definable in the real field with re
 ## Research note: sharp growth of the asymptotic coefficients
 
 [Sharp Growth of the Asymptotic Coefficients of Finite Self-Power Sums](notes/sharp-asymptotics-of-self-power-coefficients.md) gives a full asymptotic equivalent with its constant and proves Gaussian localization of the contributing shifts around $N/\log N$.
+
+## Research note: optimal truncation at integer inputs
+
+[Optimal Truncation of the Self-Power Sum Expansion](notes/optimal-truncation-of-self-power-sums.md) determines the central error profile and the leading displacement of the best truncation from the least-term position.
