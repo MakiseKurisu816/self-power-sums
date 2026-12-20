@@ -1,6 +1,6 @@
 # Finite Self-Power Sums
 
-**Current preprint (v2, December 20, 2026)**  
+**Original self-power sum preprint (v2, December 20, 2026)**  
 **Elementary Interpolation and Nonexistence Theorems for Finite Self-Power Sums**  
 **Author:** ZL · English · 7 pages
 
@@ -17,3 +17,12 @@ This manuscript consolidates and supersedes the two separate v1 preprints. It is
 The revision proves the global real-analytic domain of the auxiliary digit-sum interpolant, expands the base and modular arguments, and includes a reproducible exact-integer verification for $n=1,\ldots,5$ without materializing the packed integers. It also explains why unrestricted trigonometric arguments affect the integer-interpolation restriction but do not give a real-variable antidifference. The paper acknowledges assistance from OpenAI's GPT.
 
 The sequence is [OEIS A001923](https://oeis.org/A001923). No priority claim is made.
+
+## Companion preprint: quadratic exponents (v1, December 20, 2026)
+
+**Elementary Interpolation and Antidifference Obstructions for Quadratic-Exponent Self-Power Sums**  
+**Author:** ZL · English
+
+[Read the PDF](preprints/Quadratic_Exponent_Self_Power_Sums_ZL.pdf) · [Download the PDF](https://raw.githubusercontent.com/MakiseKurisu816/self-power-sums/main/preprints/Quadratic_Exponent_Self_Power_Sums_ZL.pdf)
+
+This companion constructs a fixed elementary interpolant for $\sum_{k=1}^n k^{k^2}$ using a baseline subtraction that isolates the square-index slice of a packed array. It also proves that the corresponding real-tail difference equation has no analytic differentially algebraic solution and rules out integer interpolation for the restricted trigonometric class specified in the paper. The paper includes Python code for exact integer verification and acknowledges assistance from OpenAI's GPT. It has not been peer reviewed.
