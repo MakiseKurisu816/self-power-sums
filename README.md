@@ -43,3 +43,8 @@ This companion gives a single elementary interpolation construction for finite s
 ## Research note: rational-diagonal exponents
 
 [Elementary Interpolation for Self-Power Sums with Rational-Diagonal Exponents](notes/rational-diagonal-exponent-self-power-sums.md) gives unrestricted interpolation for every positive-integer rational-diagonal exponent sequence, and an exact restricted classification for every exponent sequence satisfying a polynomial-coefficient linear recurrence, including all rational diagonals and algebraic generating functions.
+
+## Research notes beyond rational diagonals
+
+- [Elementary interpolation for factorial exponents](notes/factorial-exponent-self-power-sums.md) treats integer-valued factorial combinations and proves a restricted obstruction for a single polynomial factorial argument.
+- [Sparse exponents and two restricted interpolation obstructions](notes/sparse-exponent-self-power-sums.md) gives fixed and variable sparse-exponent constructions and proves the bounded-growth and recurring-value obstructions.
